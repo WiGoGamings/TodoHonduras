@@ -1,0 +1,20 @@
+[
+  {
+    "id": "promo-data-1",
+    "title": "Semana de lanzamiento con envio gratis",
+    "subtitle": "Destaca tus productos estrella en la portada y aumenta conversion desde el primer dia.",
+    "image": "https://images.unsplash.com/photo-1556740758-90de374c12ad?auto=format&fit=crop&w=1600&q=80"
+  },
+  {
+    "id": "promo-data-2",
+    "title": "Colecciones inteligentes para moda y hogar",
+    "subtitle": "Activa recomendaciones dinamicas y simplifica la navegacion del cliente.",
+    "image": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1600&q=80"
+  },
+  {
+    "id": "promo-data-3",
+    "title": "Ofertas por temporada con campanas automatizadas",
+    "subtitle": "Programa descuentos por categoria y empuja tus ventas en fechas clave.",
+    "image": "https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=1600&q=80"
+  }
+]

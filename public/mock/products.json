@@ -1,0 +1,222 @@
+[
+  {
+    "id": "p-101",
+    "name": "Smartphone Nova X",
+    "category": "electronica",
+    "subcategory": "Celulares",
+    "catalogSize": "small",
+    "features": ["Quick view", "Color swatches"],
+    "description": "Pantalla AMOLED y bateria de larga duracion para uso diario.",
+    "price": "459.00",
+    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "p-102",
+    "name": "Laptop Edge 14",
+    "category": "electronica",
+    "subcategory": "Computadoras",
+    "catalogSize": "medium",
+    "features": ["Mega menu", "Sticky header"],
+    "description": "Ultraligera con procesador de alto rendimiento para trabajo remoto.",
+    "price": "899.00",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "p-103",
+    "name": "Barra de Sonido Wave",
+    "category": "electronica",
+    "subcategory": "Audio",
+    "catalogSize": "small",
+    "features": ["Quick view", "Sticky header"],
+    "description": "Sonido envolvente ideal para cine en casa.",
+    "price": "0",
+    "image": "https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "p-104",
+    "name": "Freidora Air Crisp",
+    "category": "electrodomesticos",
+    "subcategory": "Cocina",
+    "catalogSize": "medium",
+    "features": ["Quick view", "Color swatches"],
+    "description": "Cocina saludable con menos aceite y control digital.",
+    "price": "129.00",
+    "image": "https://images.unsplash.com/photo-1585238342024-78d387f4a707?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "p-105",
+    "name": "Lavadora Turbo Clean",
+    "category": "electrodomesticos",
+    "subcategory": "Lavado",
+    "catalogSize": "large",
+    "features": ["Mega menu", "Sticky header"],
+    "description": "Ciclo rapido y ahorro energetico para familias.",
+    "price": "599.00",
+    "image": "https://images.unsplash.com/photo-1626806787461-102c1a5b1c09?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "p-106",
+    "name": "Aire Acondicionado Breeze",
+    "category": "electrodomesticos",
+    "subcategory": "Climatizacion",
+    "catalogSize": "large",
+    "features": ["Sticky header", "Color swatches"],
+    "description": "Silencioso y eficiente para habitaciones medianas.",
+    "price": "420.00",
+    "image": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "p-107",
+    "name": "Lampara Orbit",
+    "category": "hogar",
+    "subcategory": "Iluminacion",
+    "catalogSize": "small",
+    "features": ["Color swatches", "Quick view"],
+    "description": "Luz calida regulable con diseno minimalista.",
+    "price": "45.90",
+    "image": "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "p-108",
+    "name": "Sofa Cloud 3P",
+    "category": "hogar",
+    "subcategory": "Muebles",
+    "catalogSize": "large",
+    "features": ["Mega menu", "Quick view"],
+    "description": "Comodidad premium con tela resistente a manchas.",
+    "price": "799.00",
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "p-109",
+    "name": "Set Cuadros Natura",
+    "category": "hogar",
+    "subcategory": "Decoracion",
+    "catalogSize": "small",
+    "features": ["Color swatches", "Sticky header"],
+    "description": "Pack decorativo para salas modernas.",
+    "price": "69.00",
+    "image": "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "p-110",
+    "name": "Chaqueta Motion",
+    "category": "ropa",
+    "subcategory": "Hombre",
+    "catalogSize": "medium",
+    "features": ["Quick view", "Mega menu"],
+    "description": "Corte urbano impermeable para uso diario.",
+    "price": "84.90",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "p-111",
+    "name": "Vestido Aura",
+    "category": "ropa",
+    "subcategory": "Mujer",
+    "catalogSize": "medium",
+    "features": ["Color swatches", "Quick view"],
+    "description": "Tela ligera con diseno elegante para temporada 2026.",
+    "price": "64.50",
+    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "p-112",
+    "name": "Conjunto Active Fit",
+    "category": "ropa",
+    "subcategory": "Deportiva",
+    "catalogSize": "medium",
+    "features": ["Sticky header", "Quick view"],
+    "description": "Conjunto transpirable para entrenamiento y running.",
+    "price": "58.00",
+    "image": "https://images.unsplash.com/photo-1517130038641-a774d04afb3c?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "p-113",
+    "name": "Tablet Vision Pro",
+    "category": "electronica",
+    "subcategory": "Computadoras",
+    "catalogSize": "medium",
+    "features": ["Quick view", "Color swatches"],
+    "description": "Pantalla de alta definicion y stylus para productividad y diseno.",
+    "price": "499.00",
+    "image": "https://images.unsplash.com/photo-1542751110-97427bbecf20?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "p-114",
+    "name": "Auriculares Pulse ANC",
+    "category": "electronica",
+    "subcategory": "Audio",
+    "catalogSize": "small",
+    "features": ["Sticky header", "Quick view"],
+    "description": "Cancelacion activa de ruido con autonomia de 30 horas.",
+    "price": "149.90",
+    "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "p-115",
+    "name": "Consola Nova Play",
+    "category": "electronica",
+    "subcategory": "Videojuegos",
+    "catalogSize": "large",
+    "features": ["Mega menu", "Quick view"],
+    "description": "Rendimiento de nueva generacion para gaming 4K.",
+    "price": "699.00",
+    "image": "https://images.unsplash.com/photo-1486401899868-0e435ed85128?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "p-116",
+    "name": "Robot Aspirador Orbit",
+    "category": "electrodomesticos",
+    "subcategory": "Cocina",
+    "catalogSize": "medium",
+    "features": ["Sticky header", "Color swatches"],
+    "description": "Limpieza inteligente con mapeo y control por app.",
+    "price": "229.00",
+    "image": "https://images.unsplash.com/photo-1518640467707-6811f4a6ab73?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "p-117",
+    "name": "Mesa Nordica N-01",
+    "category": "hogar",
+    "subcategory": "Muebles",
+    "catalogSize": "large",
+    "features": ["Mega menu", "Color swatches"],
+    "description": "Mesa de comedor en madera natural para 6 puestos.",
+    "price": "455.00",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "p-118",
+    "name": "Espejo Aura LED",
+    "category": "hogar",
+    "subcategory": "Decoracion",
+    "catalogSize": "small",
+    "features": ["Color swatches", "Quick view"],
+    "description": "Espejo con iluminacion LED regulable para ambientes modernos.",
+    "price": "89.00",
+    "image": "https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "p-119",
+    "name": "Tenis Urban Sprint",
+    "category": "ropa",
+    "subcategory": "Deportiva",
+    "catalogSize": "medium",
+    "features": ["Quick view", "Sticky header"],
+    "description": "Tenis ligeros para entrenamiento diario y estilo urbano.",
+    "price": "74.00",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "p-120",
+    "name": "Bolso Metro Line",
+    "category": "ropa",
+    "subcategory": "Mujer",
+    "catalogSize": "small",
+    "features": ["Color swatches", "Mega menu"],
+    "description": "Bolso versatil para oficina y salidas de fin de semana.",
+    "price": "54.00",
+    "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80"
+  }
+]

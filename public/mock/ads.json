@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ad-01",
+    "title": "Semana Flash: Hasta 45% OFF en colecciones premium",
+    "tagline": "Marketing estacional",
+    "image": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=1600&q=80"
+  },
+  {
+    "id": "ad-02",
+    "title": "Lanzamiento Primavera 2026 para marcas en crecimiento",
+    "tagline": "Nueva temporada",
+    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&q=80"
+  },
+  {
+    "id": "ad-03",
+    "title": "Campana de fidelizacion con envios rapidos y seguros",
+    "tagline": "Experiencia cliente",
+    "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1600&q=80"
+  }
+]
